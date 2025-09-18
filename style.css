@@ -1,0 +1,515 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1e0135de;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    z-index: 100;
+}
+
+header h1 {
+    color: white;
+    font-size: 26px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+/* Header Links */
+header ul li a {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 12px;   
+    transition: color 0.3s;
+}
+
+/* Underline effect */
+header ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;   
+    width: 0%;
+    height: 2px;
+    background: blue;
+    transition: width 0.3s ease;
+}
+
+
+header ul li a:hover::after {
+    width: 100%;
+}
+
+header ul li a:hover {
+    color: darkblue;
+}
+
+
+/* Intro Section */
+.intro {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 100vh;
+    padding: 100px 50px 60px; 
+    gap: 40px; 
+}
+
+.myName {
+    max-width: 600px;
+}
+
+.myName h1 {
+    font-size: 55px; 
+    font-weight: bold;
+}
+
+.myName h1 span {
+    color: rgba(0, 0, 255, 0.88);
+}
+
+.role {
+    font-size: 26px; 
+    color:  orange;
+    margin: 15px 0;
+}
+
+.desc {
+    margin: 20px 0;
+    color: white;
+    font-size: 18px; 
+}
+
+/* Buttons */
+.btns {
+    margin-top: 25px;
+}
+
+.btns a {
+    display: inline-block;
+    margin-right: 20px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact {
+    background:  #1e0135de;
+    color: #fff;
+}
+.contact:hover{
+    background-color: darkblue;
+}
+
+.work {
+    border: 2px solid darkblue;
+    color: white;
+    background: transparent;
+}
+
+.work:hover {
+    background: darkblue;
+    color: wheat;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.stats div h2 {
+    color: red;
+    font-size: 34px;
+}
+
+.stats div p {
+    color: white;
+    font-size: 16px;
+}
+
+.myImg {
+    position: relative;
+    display: inline-block;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(255, 77, 0, 0.5);
+    text-align: center;
+}
+
+.myImg img {
+    width: 450px; 
+    height: 57vh;
+    border-radius: 25px;
+    display: block;
+}
+
+
+.availability {
+    position: absolute;
+    top: 15px;              /* distance from top */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 77, 0, 0.85);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.hire-btn {
+    position: absolute;
+    bottom: 15px;          
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    padding: 10px 22px;
+    background: #0e0e0e3e;
+    color: #fff;
+    border: solid blue 1px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.hire-btn:hover {
+    background-color: darkblue;
+}
+/* About Me Section */
+.aboutme {
+    text-align: center;
+    padding: 300px 50px;
+    background: transparent;
+    max-width: 1000px;
+    margin-top: 70px;
+    margin: auto;
+}
+
+.aboutme h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.underline {
+    width: 60px;
+    height: 3px;
+    background: blue;
+    margin: 0 auto 30px;
+    border-radius: 2px;
+}
+
+.aboutme p {
+    color: #ccc;
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+/* Stats cards in About */
+.about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.about-stats .card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    width: 200px;
+    box-shadow: 0 0 15px rgba(10, 1, 127, 0.349);
+    transition: transform 0.3s;
+}
+
+.about-stats .card:hover {
+    transform: translateY(-5px);
+}
+
+.about-stats .card h3 {
+    color: #ff4d00;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.about-stats .card p {
+    color: #bbb;
+    font-size: 16px;
+}
+/* Skills Section */
+.skills {
+    text-align: center;
+    padding: 300px 50px;
+    max-width: 1200px;
+    margin-top: 70px;
+    margin: auto;
+}
+
+.skills h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.skills .underline {
+    width: 80px;
+    height: 3px;
+    background: blue;
+    margin: 0 auto 40px;
+    border-radius: 2px;
+}
+
+/* Container for skill cards */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Each skill card */
+.skill-card {
+    background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+    border-radius: 25px;
+    padding: 30px 25px;
+    width: 300px;
+    box-shadow: 0 0 20px rgba(10, 2, 166, 0.378);
+    text-align: left;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(2, 4, 112, 0.5);
+}
+
+.skill-card h3 {
+    color: #ff4d00;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.skill-card p {
+    color: #ddd;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Icons row */
+.icons {
+    margin-bottom: 20px;
+    font-size: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.projects {
+    text-align: center;
+    padding: 280px 20px;
+}
+
+.projects h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.projects .underline {
+    width: 80px;
+    height: 3px;
+    background: blue;
+    margin: 0 auto 40px;
+    border-radius: 2px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+    width: 300px;
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    text-align: left;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 25px rgba(55, 0, 255, 0.6);
+}
+
+.project-card .tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff4d00;
+    color: #fff;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    font-size: 1.3rem;
+    margin: 40px 0 10px;
+    color: #fff;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+.contact {
+    background-color: #1e0135de;
+    text-align: center;
+    padding: 300px 40px;
+    color: #fff;
+}
+
+.contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.contact .underline {
+    width: 80px;
+    height: 3px;
+    background: #ff4d00;
+    margin: 0 auto 40px;
+    border-radius: 2px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.contact-info {
+    max-width: 400px;
+}
+
+.contact-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.contact-info ul li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.socials a {
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 20px;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.socials a:hover {
+    color: #ff4d00;
+}
+
+/* Form Styling */
+.contact-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    width: 350px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #ff4d00, #ff7b00);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background: linear-gradient(90deg, #ff7b00, #ff4d00);
+}
